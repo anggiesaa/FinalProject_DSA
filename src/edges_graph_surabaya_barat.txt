@@ -1,0 +1,175 @@
+Asal,Tujuan,Nama Jalan,Jarak (KM),Waktu (Menit),Arah
+P01,S03,Jl. Raya Kandangan,0.60,1,2 Arah
+S03,P01,Jl. Raya Kandangan,0.60,1,2 Arah
+P01,S04,Jl. Raya Manukan Kulon,1.17,2,2 Arah
+S04,P01,Jl. Raya Manukan Kulon,1.17,2,2 Arah
+P02,S01,Jl. Raya Pakal - Benowo,1.47,3,2 Arah
+S01,P02,Jl. Raya Pakal - Benowo,1.47,3,2 Arah
+P02,S02,Jl. Raya Babat Jerawat - Sememi,1.20,2,2 Arah
+S02,P02,Jl. Raya Babat Jerawat - Sememi,1.20,2,2 Arah
+P03,S19,Jl. Raya Menganti - Lakarsantri,1.34,3,2 Arah
+S19,P03,Jl. Raya Menganti - Lakarsantri,1.34,3,2 Arah
+P03,S13,Jl. Raya Made - CitraLand,2.62,5,2 Arah
+S13,P03,Jl. Raya Made - CitraLand,2.62,5,2 Arah
+P04,S08,Jl. Margomulyo,2.49,5,2 Arah
+S08,P04,Jl. Margomulyo,2.49,5,2 Arah
+P04,S06,Jl. Margomulyo - Tambak Osowilangun,4.06,8,2 Arah
+S06,P04,Jl. Margomulyo - Tambak Osowilangun,4.06,8,2 Arah
+K01,S03,Jl. Tengger Kandangan,0.60,1,2 Arah
+S03,K01,Jl. Tengger Kandangan,0.60,1,2 Arah
+K02,S04,Jl. Raya Banjar Sugihan,0.70,1,2 Arah
+S04,K02,Jl. Raya Banjar Sugihan,0.70,1,2 Arah
+K02,S03,Jl. Raya Kandangan - Banjar Sugihan,1.25,3,2 Arah
+S03,K02,Jl. Raya Kandangan - Banjar Sugihan,1.25,3,2 Arah
+K03,S07,Jl. Manukan Tengah - Buntaran,0.36,1,2 Arah
+S07,K03,Jl. Manukan Tengah - Buntaran,0.36,1,2 Arah
+K03,S04,Jl. Manukan Kulon,1.50,3,2 Arah
+S04,K03,Jl. Manukan Kulon,1.50,3,2 Arah
+K04,S04,Jl. Raya Bringin - Bibis,0.91,2,2 Arah
+S04,K04,Jl. Raya Bringin - Bibis,0.91,2,2 Arah
+K04,S14,Jl. Raya Bringin - Sambikerep,2.98,6,2 Arah
+S14,K04,Jl. Raya Bringin - Sambikerep,2.98,6,2 Arah
+K05,S02,Jl. Raya Sememi,0.90,2,2 Arah
+S02,K05,Jl. Raya Sememi,0.90,2,2 Arah
+K06,S14,Jl. Raya Sambikerep,1.53,3,2 Arah
+S14,K06,Jl. Raya Sambikerep,1.53,3,2 Arah
+K06,S13,Jl. Jelidro - CitraLand,2.35,5,2 Arah
+S13,K06,Jl. Jelidro - CitraLand,2.35,5,2 Arah
+K07,S02,Jl. Raya Babat Jerawat,0.47,1,2 Arah
+S02,K07,Jl. Raya Babat Jerawat,0.47,1,2 Arah
+K08,S01,Jl. Raya Pakal,1.29,3,2 Arah
+S01,K08,Jl. Raya Pakal,1.29,3,2 Arah
+K09,S01,Jl. Raya Benowo,1.27,3,2 Arah
+S01,K09,Jl. Raya Benowo,1.27,3,2 Arah
+K10,S01,Jl. Raya Sumber Rejo - Benowo,1.86,4,2 Arah
+S01,K10,Jl. Raya Sumber Rejo - Benowo,1.86,4,2 Arah
+K11,S19,Jl. Raya Lakarsantri,1.07,2,2 Arah
+S19,K11,Jl. Raya Lakarsantri,1.07,2,2 Arah
+K12,S19,Jl. Raya Jeruk - Menganti,1.62,3,2 Arah
+S19,K12,Jl. Raya Jeruk - Menganti,1.62,3,2 Arah
+K12,S20,Jl. Raya Jeruk - Bangkingan,1.86,4,2 Arah
+S20,K12,Jl. Raya Jeruk - Bangkingan,1.86,4,2 Arah
+K13,S13,Jl. Raya Made,2.34,5,2 Arah
+S13,K13,Jl. Raya Made,2.34,5,2 Arah
+K13,S04,Jl. Raya Alas Malang - Bringin,3.74,7,2 Arah
+S04,K13,Jl. Raya Alas Malang - Bringin,3.74,7,2 Arah
+K14,S21,Jl. Raya Lidah Kulon,1.52,3,2 Arah
+S21,K14,Jl. Raya Lidah Kulon,1.52,3,2 Arah
+K14,S20,Jl. Raya Lidah Kulon - Bangkingan,2.91,6,2 Arah
+S20,K14,Jl. Raya Lidah Kulon - Bangkingan,2.91,6,2 Arah
+K15,S21,Jl. Raya Lidah Wetan,1.11,2,2 Arah
+S21,K15,Jl. Raya Lidah Wetan,1.11,2,2 Arah
+K15,S22,Jl. Raya Lidah Wetan - Menganti,2.30,5,2 Arah
+S22,K15,Jl. Raya Lidah Wetan - Menganti,2.30,5,2 Arah
+K16,S20,Jl. Raya Bangkingan,1.45,3,2 Arah
+S20,K16,Jl. Raya Bangkingan,1.45,3,2 Arah
+K17,S14,Jl. Raya Lontar,0.76,2,2 Arah
+S14,K17,Jl. Raya Lontar,0.76,2,2 Arah
+K17,S15,Jl. Raya Lontar - Pakuwon,1.82,4,2 Arah
+S15,K17,Jl. Raya Lontar - Pakuwon,1.82,4,2 Arah
+K18,S22,Jl. Raya Sumurwelut - Menganti,2.36,5,2 Arah
+S22,K18,Jl. Raya Sumurwelut - Menganti,2.36,5,2 Arah
+K19,S08,Jl. Balongsari Tama Timur,0.85,2,2 Arah
+S08,K19,Jl. Balongsari Tama Timur,0.85,2,2 Arah
+K19,S07,Jl. Balongsari Tama Barat,0.89,2,2 Arah
+S07,K19,Jl. Balongsari Tama Barat,0.89,2,2 Arah
+K20,S08,Jl. Raya Tandes,1.06,2,2 Arah
+S08,K20,Jl. Raya Tandes,1.06,2,2 Arah
+K21,S07,Jl. Manukan Wetan - Buntaran,0.48,1,2 Arah
+S07,K21,Jl. Manukan Wetan - Buntaran,0.48,1,2 Arah
+K22,S08,Jl. Tanjungsari,1.06,2,2 Arah
+S08,K22,Jl. Tanjungsari,1.06,2,2 Arah
+K23,S08,Jl. Karangpoh,0.55,1,2 Arah
+S08,K23,Jl. Karangpoh,0.55,1,2 Arah
+K23,S09,Jl. Karangpoh - Balongsari,1.19,2,2 Arah
+S09,K23,Jl. Karangpoh - Balongsari,1.19,2,2 Arah
+K24,S06,Jl. Tambak Sarioso,1.21,2,2 Arah
+S06,K24,Jl. Tambak Sarioso,1.21,2,2 Arah
+K25,S10,Jl. Asem Raya,1.31,3,2 Arah
+S10,K25,Jl. Asem Raya,1.31,3,2 Arah
+K26,S10,Jl. Genting Kalianak,1.64,3,2 Arah
+S10,K26,Jl. Genting Kalianak,1.64,3,2 Arah
+K27,S11,Jl. Sukomanunggal,2.01,4,2 Arah
+S11,K27,Jl. Sukomanunggal,2.01,4,2 Arah
+K27,S08,Jl. Raya Sukomanunggal - Tandes,2.30,5,2 Arah
+S08,K27,Jl. Raya Sukomanunggal - Tandes,2.30,5,2 Arah
+K28,S06,Jl. Tambak Osowilangon,1.24,2,2 Arah
+S06,K28,Jl. Tambak Osowilangon,1.24,2,2 Arah
+K29,S12,Jl. Raya Kupang Jaya - Sonokwijenan,0.75,2,2 Arah
+S12,K29,Jl. Raya Kupang Jaya - Sonokwijenan,0.75,2,2 Arah
+K30,S11,Jl. Simomulyo Baru,0.84,2,2 Arah
+S11,K30,Jl. Simomulyo Baru,0.84,2,2 Arah
+K31,S17,Jl. Putat Gede - Bundaran Satelit,0.72,1,2 Arah
+S17,K31,Jl. Putat Gede - Bundaran Satelit,0.72,1,2 Arah
+K31,S18,Jl. Putat Gede - HR Muhammad,0.84,2,2 Arah
+S18,K31,Jl. Putat Gede - HR Muhammad,0.84,2,2 Arah
+K32,S11,Jl. Simo Kwagean - Simomulyo,0.75,2,2 Arah
+S11,K32,Jl. Simo Kwagean - Simomulyo,0.75,2,2 Arah
+K33,S05,Jl. Romokalisari - GBT,3.92,8,2 Arah
+S05,K33,Jl. Romokalisari - GBT,3.92,8,2 Arah
+K33,S06,Jl. Raya Romokalisari,4.02,8,2 Arah
+S06,K33,Jl. Raya Romokalisari,4.02,8,2 Arah
+S01,S02,Jl. Raya Benowo - Sememi,2.65,5,2 Arah
+S02,S01,Jl. Raya Benowo - Sememi,2.65,5,2 Arah
+S01,S05,Jl. Jawar - Akses GBT,4.78,10,2 Arah
+S05,S01,Jl. Jawar - Akses GBT,4.78,10,2 Arah
+S02,S03,Jl. Raya Sememi - Kandangan,2.50,5,2 Arah
+S03,S02,Jl. Raya Sememi - Kandangan,2.50,5,2 Arah
+S03,S04,Jl. Raya Kandangan - Manukan Kulon,1.56,3,2 Arah
+S04,S03,Jl. Raya Kandangan - Manukan Kulon,1.56,3,2 Arah
+S04,S07,Jl. Manukan Tama,1.84,4,2 Arah
+S07,S04,Jl. Manukan Tama,1.84,4,2 Arah
+S04,S09,Jl. Bibis Tama - Balongsari,2.58,5,2 Arah
+S09,S04,Jl. Bibis Tama - Balongsari,2.58,5,2 Arah
+S04,S14,Jl. Raya Lontar - Sambikerep,2.93,6,2 Arah
+S14,S04,Jl. Raya Lontar - Sambikerep,2.93,6,2 Arah
+S05,S06,Jl. Akses Tol Romokalisari,2.66,5,2 Arah
+S06,S05,Jl. Akses Tol Romokalisari,2.66,5,2 Arah
+S06,S08,Jl. Tambak Osowilangun - Margomulyo,6.10,12,2 Arah
+S08,S06,Jl. Tambak Osowilangun - Margomulyo,6.10,12,2 Arah
+S07,S08,Jl. Raya Buntaran - Tandes,1.74,3,2 Arah
+S08,S07,Jl. Raya Buntaran - Tandes,1.74,3,2 Arah
+S07,S09,Jl. Balongsari Tama Utara,1.01,2,2 Arah
+S09,S07,Jl. Balongsari Tama Utara,1.01,2,2 Arah
+S08,S10,Jl. Margomulyo - Dupak Rukun,3.72,7,2 Arah
+S10,S08,Jl. Margomulyo - Dupak Rukun,3.72,7,2 Arah
+S08,S16,Jl. Raya Tandes - Darmo Permai,3.39,7,2 Arah
+S16,S08,Jl. Raya Tandes - Darmo Permai,3.39,7,2 Arah
+S09,S14,Jl. Balongsari - Lontar,2.39,5,2 Arah
+S14,S09,Jl. Balongsari - Lontar,2.39,5,2 Arah
+S10,S11,Jl. Banyu Urip,3.48,7,2 Arah
+S11,S10,Jl. Banyu Urip,3.48,7,2 Arah
+S11,S12,Jl. Simo Kwagean - Kupang Jaya,1.66,3,2 Arah
+S12,S11,Jl. Simo Kwagean - Kupang Jaya,1.66,3,2 Arah
+S12,S17,Jl. Raya Simo Gunung - Bundaran Satelit,1.44,3,2 Arah
+S17,S12,Jl. Raya Simo Gunung - Bundaran Satelit,1.44,3,2 Arah
+S13,S14,Jl. Citra Raya Utama - Sambikerep,2.57,5,2 Arah
+S14,S13,Jl. Citra Raya Utama - Sambikerep,2.57,5,2 Arah
+S13,S19,Jl. Raya Menganti - Lakarsantri,3.57,7,2 Arah
+S19,S13,Jl. Raya Menganti - Lakarsantri,3.57,7,2 Arah
+S14,S15,Jl. Raya Lontar - Mayjend Yono Suwoyo,2.11,4,2 Arah
+S15,S14,Jl. Raya Lontar - Mayjend Yono Suwoyo,2.11,4,2 Arah
+S15,S16,Jl. Bukit Darmo Boulevard,1.95,4,2 Arah
+S16,S15,Jl. Bukit Darmo Boulevard,1.95,4,2 Arah
+S15,S21,Jl. Mayjend Yono Suwoyo - Unesa,2.04,4,2 Arah
+S21,S15,Jl. Mayjend Yono Suwoyo - Unesa,2.04,4,2 Arah
+S16,S18,Jl. Raya Darmo Permai Selatan,0.63,1,2 Arah
+S18,S16,Jl. Raya Darmo Permai Selatan,0.63,1,2 Arah
+S17,S18,Jl. HR. Muhammad,1.50,3,2 Arah
+S18,S17,Jl. HR. Muhammad,1.50,3,2 Arah
+S17,S25,Jl. Mayjend Sungkono,2.51,5,2 Arah
+S25,S17,Jl. Mayjend Sungkono,2.51,5,2 Arah
+S19,S20,Jl. Raya Lakarsantri,1.95,4,2 Arah
+S20,S19,Jl. Raya Lakarsantri,1.95,4,2 Arah
+S19,S22,Jl. Raya Menganti Babatan,6.55,13,2 Arah
+S22,S19,Jl. Raya Menganti Babatan,6.55,13,2 Arah
+S20,S21,Jl. Raya Lidah Kulon - Lidah Wetan,4.40,9,2 Arah
+S21,S20,Jl. Raya Lidah Kulon - Lidah Wetan,4.40,9,2 Arah
+S21,S22,Jl. Raya Menganti Lidah Wetan,1.79,4,2 Arah
+S22,S21,Jl. Raya Menganti Lidah Wetan,1.79,4,2 Arah
+S22,S23,Jl. Raya Menganti Wiyung,1.89,4,2 Arah
+S23,S22,Jl. Raya Menganti Wiyung,1.89,4,2 Arah
+S23,S24,Jl. Raya Wiyung - Mastrip,1.53,3,2 Arah
+S24,S23,Jl. Raya Wiyung - Mastrip,1.53,3,2 Arah
+S24,S25,Jl. Raya Gunung Sari,2.75,6,2 Arah
+S25,S24,Jl. Raya Gunung Sari,2.75,6,2 Arah
