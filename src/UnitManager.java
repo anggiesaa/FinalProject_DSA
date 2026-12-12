@@ -1,5 +1,5 @@
 
-//Data unit pemadam dan pencarian unit menggunakan Binary Search.
+/** Data unit pemadam dan pencarian unit (Binary Search). */
 public class UnitManager {
 
     private final FireUnit[] units;
@@ -7,24 +7,41 @@ public class UnitManager {
     public UnitManager() {
 
         units = new FireUnit[] {
+
+            // Pos P01
             new FireUnit("U001", "P01", true),
-            new FireUnit("U002", "P02", true),
-            new FireUnit("U003", "P03", true),
-            new FireUnit("U004", "P04", true)
+            new FireUnit("U002", "P01", true),
+            new FireUnit("U003", "P01", true),
+            new FireUnit("U004", "P01", true),
+
+            // Pos P02
+            new FireUnit("U005", "P02", true),
+            new FireUnit("U006", "P02", true),
+            new FireUnit("U007", "P02", true),
+            new FireUnit("U008", "P02", true),
+
+            // Pos P03
+            new FireUnit("U009", "P03", true),
+            new FireUnit("U010", "P03", true),
+            new FireUnit("U011", "P03", true),
+            new FireUnit("U012", "P03", true),
+
+            // Pos P04
+            new FireUnit("U013", "P04", true),
+            new FireUnit("U014", "P04", true),
+            new FireUnit("U015", "P04", true),
+            new FireUnit("U016", "P04", true)
         };
     }
 
-    // Mengambil seluruh data unit
     public FireUnit[] getAll() {
         return units;
     }
 
-    // Menghitung jumlah unit
     public int count() {
         return units.length;
     }
 
-    // Menghitung unit yang tersedia
     public int availableCount() {
 
         int jumlah = 0;
